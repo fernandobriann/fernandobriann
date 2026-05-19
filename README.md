@@ -19,10 +19,9 @@ With hands-on experience in SQL, Python, Tableau, Power BI, and Looker Studio, I
 
 # 📫 Connect with Me
 
-- 💼 LinkedIn: [Your LinkedIn Link]
+- 💼 LinkedIn: https://www.linkedin.com/in/fernando-brian-data/
 - 📧 Email: fernando.brian.work@gmail.com
-- 🌐 Tableau: [Your Tableau Link]
-- 💻 GitHub: [Your GitHub Link]
+- 🌐 Tableau: https://public.tableau.com/app/profile/fernando.brian/vizzes
 
 ---
 
